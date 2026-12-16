@@ -19,6 +19,7 @@ a collection of reusable design and ui implementation skills extracted from the 
 | `pwa-install-and-offline-experience/` | install prompts, download page, manifest, service worker caching, and offline fallback |
 | `kenja-chat-widget/` | floating ai chat companion, conversation ui, bilingual controls, and accessibility |
 | `toppa-auth-and-conversion-ui/` | login, register, pricing, popups, toasts, install prompts, and conversion surfaces |
+| `toppa-public-navbar-design/` | public marketing header, announcement marquee, centered dark nav dock, account dropdown, language toggle, overlay menu, and download behavior |
 
 ## contents
 
