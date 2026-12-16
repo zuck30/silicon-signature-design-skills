@@ -3,9 +3,11 @@ name: kenja-chat-widget
 description: Design and refine the Kenja AI chat companion widget. Use for floating chat launchers, chat panels, message bubbles, suggested prompts, loading states, bilingual controls, mobile chat layouts, and interactions connected to the chat API.
 ---
 
+![skill preview](./screenshot.webp)
+
 # Kenja Chat Widget
 
-Kenja is Toppa AI's floating career assistant. The widget should feel present but not intrusive, friendly but product-focused, and readable on both mobile and desktop.
+Kenja is the product's floating career assistant. The widget should feel present but not intrusive, friendly but product-focused, and readable on both mobile and desktop.
 
 ## Entry point and layout
 
@@ -27,7 +29,7 @@ Kenja is Toppa AI's floating career assistant. The widget should feel present bu
 
 ## Scope and copy
 
-Kenja only answers Toppa AI, CV, cover letter, job search, interview, and career questions. Keep the assistant honest about product features and pricing.
+Kenja only answers product, CV, cover letter, job search, interview, and career questions. Keep the assistant honest about product features and pricing.
 
 - Use plain, concise language.
 - Match the user's English or Swahili preference when language context supports it.
@@ -46,7 +48,7 @@ Kenja only answers Toppa AI, CV, cover letter, job search, interview, and career
 
 - Use brand slate `#55606D` and ink `#16191D`.
 - Keep surfaces quiet. Do not turn the chat panel into a neon widget.
-- Match card radii and border rules with the surrounding Toppa page.
+- Match card radii and border rules with the surrounding page.
 - Use Flaticon icons only.
 - Use the same motion restraint as other overlays, with reduced motion support.
 

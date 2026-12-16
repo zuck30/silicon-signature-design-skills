@@ -3,6 +3,8 @@ name: job-board-experience-design
 description: Design and implement job board flows across public pages and authenticated dashboards. Use for job listings, search and filters, saved jobs, application tracking, job detail pages, apply actions, CV tailoring, job alerts, role explainers, and dashboard job summaries.
 ---
 
+![skill preview](./screenshot.webp)
+
 # Job Board Experience Design
 
 One job experience shared between public and authenticated contexts, with different shells and layouts but identical card semantics and behavior.

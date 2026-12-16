@@ -1,7 +1,9 @@
 ---
 name: flaticon-icon-system
-description: Use the Toppa AI Flaticon icon convention. Use whenever adding, replacing, or reviewing icons in navigation, cards, buttons, jobs, dashboards, download pages, or marketing sections. Covers the shared FlaticonIcon map, tinting, sizing, active states, and avoiding icon-family mixing.
+description: Use the Silicon Signature Flaticon icon convention. Use whenever adding, replacing, or reviewing icons in navigation, cards, buttons, jobs, dashboards, download pages, or marketing sections. Covers the shared FlaticonIcon map, tinting, sizing, active states, and avoiding icon-family mixing.
 ---
+
+![skill preview](./screenshot.webp)
 
 # Flaticon Icon System
 

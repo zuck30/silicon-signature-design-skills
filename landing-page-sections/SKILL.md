@@ -1,9 +1,11 @@
 ---
-name: toppa-landing-page-sections
-description: Compose and refine marketing landing pages in the Toppa AI style. Use for hero banners, feature sections, workflow storytelling, testimonials, partner logos, FAQ blocks, call-to-action bands, pricing sections, and page section ordering.
+name: landing-page-sections
+description: Compose and refine marketing landing pages in the Silicon Signature style. Use for hero banners, feature sections, workflow storytelling, testimonials, partner logos, FAQ blocks, call-to-action bands, pricing sections, and page section ordering.
 ---
 
-# Toppa Landing Page Sections
+![skill preview](./screenshot.webp)
+
+# Landing Page Sections
 
 The landing page is a sequence of calm, high-contrast sections that move from promise to proof to action. Each section has one job and one primary visual idea.
 

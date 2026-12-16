@@ -3,6 +3,8 @@ name: silicon-signature-design-skills
 description: Apply the Silicon Signature design language to web UI work. Use when designing or polishing cards, panels, image frames, search bars, buttons, navigation, job listings, dashboards, template galleries, or mobile docks. The signature is dual thin hairline borders, quiet grey surfaces on white canvases, restrained corner radii, Flaticon-only iconography, and selective Apple liquid glass.
 ---
 
+![skill preview](./screenshot.webp)
+
 # Silicon Signature Design
 
 A precise UI language for interfaces that should feel engineered, quiet, and recognisable by a repeatable visual signature. The signature is not decoration. It is a small set of edge, surface, and icon rules applied consistently.

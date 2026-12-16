@@ -1,9 +1,11 @@
 ---
-name: toppa-public-navbar-design
-description: Preserve and extend the public Toppa AI navbar exactly as it looks in the product. Use when editing the marketing header, announcement bar, centered dark nav dock, active nav states, language toggle, account dropdown, overlay menu, download button, mobile menu, or navbar behavior across public pages.
+name: public-navbar-design
+description: Preserve and extend the public product navbar exactly as it looks in the product. Use when editing the marketing header, announcement bar, centered dark nav dock, active nav states, language toggle, account dropdown, overlay menu, download button, mobile menu, or navbar behavior across public pages.
 ---
 
-# Toppa Public Navbar Design
+![skill preview](./screenshot.webp)
+
+# Public Navbar Design
 
 The public navbar is a fixed transparent header with a separate announcement strip above a centered dark pill dock. It should stay visually exact. Do not redesign it into a grey dashboard topbar or add decoration to normal nav links.
 
@@ -124,7 +126,7 @@ The overlay is a separate opaque surface under the main bar, not a transparent f
 - Third column is a dark promotional card in the 3-column slot.
 - Background `#16191D`, border `#55606D`, small radius, min height `340px`.
 - Uses `liquid-edge` animated rim and a faint bot image background at low opacity.
-- Displays a white Flaticon talk icon, Explore Toppa AI heading, short description, and a Build CV Now CTA.
+- Displays a white Flaticon talk icon, explore heading, short description, and a Build CV Now CTA.
 - CTA is wrapped in a dark dock style pad and uses black button fill with AI Flaticon icon.
 
 ### Menu footer

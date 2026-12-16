@@ -1,7 +1,9 @@
 ---
 name: template-gallery-design
-description: Build searchable template galleries and preview grids in the Toppa AI style. Use for CV template catalogs, product gallery sections, filterable card grids, hover preview actions, framed previews, and matching search bars across /templates and /product.
+description: Build searchable template galleries and preview grids in the Silicon Signature style. Use for CV template catalogs, product gallery sections, filterable card grids, hover preview actions, framed previews, and matching search bars across /templates and /product.
 ---
+
+![skill preview](./screenshot.webp)
 
 # Template Gallery Design
 

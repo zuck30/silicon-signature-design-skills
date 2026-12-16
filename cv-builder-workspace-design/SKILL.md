@@ -1,7 +1,9 @@
 ---
 name: cv-builder-workspace-design
-description: Design and extend the Toppa AI CV builder workspace. Use for CV editing screens, section navigation, live previews, template selection, import and tailor dialogs, progress rings, export actions, save flows, and guided career tooling.
+description: Design and extend a CV builder workspace. Use for CV editing screens, section navigation, live previews, template selection, import and tailor dialogs, progress rings, export actions, save flows, and guided career tooling.
 ---
+
+![skill preview](./screenshot.webp)
 
 # CV Builder Workspace Design
 

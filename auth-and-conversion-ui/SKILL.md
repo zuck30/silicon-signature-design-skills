@@ -1,9 +1,11 @@
 ---
-name: toppa-auth-and-conversion-ui
-description: Design and implement Toppa AI authentication and conversion surfaces. Use for login, register, password reset or magic-code help, install and PWA prompts, popups, toasts, pricing cards, and other high-intent onboarding or conversion UI.
+name: auth-and-conversion-ui
+description: Design and implement authentication and conversion surfaces. Use for login, register, password reset or magic-code help, install and PWA prompts, popups, toasts, pricing cards, and other high-intent onboarding or conversion UI.
 ---
 
-# Toppa Auth and Conversion UI
+![skill preview](./screenshot.webp)
+
+# Auth and Conversion UI
 
 High-intent surfaces should remove doubt. They use the same brand palette as the rest of the product, with stronger visual focus, clear primitives, and minimal distractions.
 
@@ -37,7 +39,7 @@ Source files:
 
 Source files:
 
-- `src/layouts/components/ui/ToppaPopup.tsx`
+- the popup component under `src/layouts/components/ui/`
 - `src/layouts/components/InstallPrompt.tsx`
 - `src/layouts/components/PWAInstallProvider.tsx`
 - `src/layouts/components/PWAProvider.tsx`

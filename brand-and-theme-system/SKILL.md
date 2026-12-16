@@ -1,11 +1,13 @@
 ---
-name: toppa-brand-and-theme-system
-description: Apply and extend the Toppa AI brand and theme system. Use when defining colors, surfaces, typography, spacing, radii, shadows, dark mode behavior, Tailwind theme tokens, generated CSS, or visual consistency across pages and components.
+name: brand-and-theme-system
+description: Apply and extend the brand and theme system. Use when defining colors, surfaces, typography, spacing, radii, shadows, dark mode behavior, Tailwind theme tokens, generated CSS, or visual consistency across pages and components.
 ---
 
-# Toppa Brand and Theme System
+![skill preview](./screenshot.webp)
 
-The Toppa AI visual identity is quiet, slate-based, and intentionally restrained. Brand consistency comes from shared tokens and restrained surfaces, not from adding more colors.
+# Brand and Theme System
+
+The visual identity is quiet, slate-based, and intentionally restrained. Brand consistency comes from shared tokens and restrained surfaces, not from adding more colors.
 
 ## Palette
 

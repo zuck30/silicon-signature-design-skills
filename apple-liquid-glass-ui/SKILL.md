@@ -3,6 +3,8 @@ name: apple-liquid-glass-ui
 description: Build Apple-style liquid glass UI surfaces for floating docks, navigation, modal controls, buttons, popups, and install prompts. Use when an interface needs frosted translucency, specular rims, soft refraction, and restrained liquid motion instead of flat blur boxes.
 ---
 
+![skill preview](./screenshot.webp)
+
 # Apple Liquid Glass UI
 
 Liquid glass should look like a physical material with light passing through it. It is not a white card with `backdrop-blur`.
@@ -112,7 +114,7 @@ Use a wraparound glow ring, a solid inner button, and one arrow or icon. The rim
 - `src/layouts/components/ui/LiquidButton.tsx`
 - `src/layouts/components/ui/BottomNav.tsx`
 - `src/layouts/components/InstallPrompt.tsx`
-- `src/layouts/components/ui/ToppaPopup.tsx`
+- the popup component under `src/layouts/components/ui/`
 - `src/layouts/partials/Header.tsx` overlay surfaces
 
 ## Verification checklist

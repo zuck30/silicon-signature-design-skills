@@ -1,7 +1,9 @@
 ---
 name: scroll-storytelling-sections
-description: Build scroll-driven marketing sections in the Toppa AI style. Use for sticky stacked feature cards, alternating image and copy layouts, typed descriptions, scroll progress transforms, fades, image frames, and workflow storytelling on landing pages.
+description: Build scroll-driven marketing sections in the Silicon Signature style. Use for sticky stacked feature cards, alternating image and copy layouts, typed descriptions, scroll progress transforms, fades, image frames, and workflow storytelling on landing pages.
 ---
+
+![skill preview](./screenshot.webp)
 
 # Scroll Storytelling Sections
 

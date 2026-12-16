@@ -1,11 +1,13 @@
 ---
 name: pwa-install-and-offline-experience
-description: Design and improve the Toppa AI progressive web app install and offline experience. Use for install prompts, the download page, service worker caching, offline page, manifest icons, app shortcuts, installation analytics, and shareable install links.
+description: Design and improve a progressive web app install and offline experience. Use for install prompts, the download page, service worker caching, offline page, manifest icons, app shortcuts, installation analytics, and shareable install links.
 ---
+
+![skill preview](./screenshot.webp)
 
 # PWA Install and Offline Experience
 
-Make installing Toppa AI feel as polished as the product itself, without requiring an app store.
+Make installing the app feel as polished as the product itself, without requiring an app store.
 
 ## Core pieces
 
@@ -35,12 +37,12 @@ Source files:
 - Respect dismissed state so prompts do not nag on every visit.
 - Show success, cancelled, and unsupported states clearly.
 - Provide a toast or inline confirmation when installation is triggered.
-- Keep the prompt visually aligned with Toppa surfaces and glass rules.
+- Keep the prompt visually aligned with product surfaces and glass rules.
 
 ## Download page
 
 - Use a centered install card with app icon, clear heading, short value proposition, and one primary install action.
-- If already installed, change primary action to Open Toppa AI.
+- If already installed, change primary action to Open the app.
 - Include install count social proof only when data exists.
 - Share section displays the current origin download URL and has a copy button with copied feedback.
 - Step cards explain Android/Chrome and iPhone/Safari separately.

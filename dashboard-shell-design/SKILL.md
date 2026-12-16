@@ -1,9 +1,11 @@
 ---
-name: toppa-dashboard-shell
-description: Build and refine dashboard shells in the Toppa AI style. Use for authenticated app layouts with a collapsible desktop sidebar, mobile drawer and bottom dock, quiet surfaces, dashboard cards, stats, list rows, settings panels, and responsive content widths.
+name: dashboard-shell-design
+description: Build and refine dashboard shells in the Silicon Signature style. Use for authenticated app layouts with a collapsible desktop sidebar, mobile drawer and bottom dock, quiet surfaces, dashboard cards, stats, list rows, settings panels, and responsive content widths.
 ---
 
-# Toppa Dashboard Shell
+![skill preview](./screenshot.webp)
+
+# Dashboard Shell Design
 
 A calm, macOS-inspired workspace shell. The structure is quiet, surfaces are light grey on white, and navigation stays accessible on every screen size.
 
@@ -45,7 +47,7 @@ Source files:
 
 ## Surfaces and tokens
 
-- Page canvas stays white in the current Toppa theme.
+- Page canvas stays white in the current light theme.
 - Cards and panels use light grey such as `#EEF0F3` or `.mac-card`.
 - Sidebar and shell chrome can use `#F3F4F6` or white depending on page context.
 - Inputs, chips, and secondary buttons use quiet grey surfaces instead of stark white when the canvas is white.
