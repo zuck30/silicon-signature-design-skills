@@ -3,6 +3,8 @@ name: unsloppy-prose
 description: rewrite and edit text to remove ai-sounding slop and telltale flags such as em dashes, buzzwords, formulaic transitions, and forced rhythm. use when asked to unslop, de-ai, humanize, tighten, or review copy while keeping the original meaning and voice.
 ---
 
+![skill preview](./screenshot.webp)
+
 # unsloppy prose
 
 this skill edits prose so it sounds like a person wrote it on purpose. remove the recognizable flags of generated text: em dashes, buzzword fog, filler transitions, template phrasing, and inflated claims. keep the meaning, facts, and voice intact. fixing slop is not a license to rewrite the author into someone else.

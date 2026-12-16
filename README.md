@@ -11,18 +11,31 @@ four reusable skills: dual-edge borders, lowercase small-caps markdown, web asse
 | `compress-web-assets/` | shrink oversized images, video, audio, fonts, documents, and other static assets; encode images to webp or avif with responsive sizes for faster pages |
 | `unsloppy-prose/` | edit prose to remove ai-sounding flags such as em dashes, buzzwords, filler transitions, and formulaic phrasing |
 
+## previews
+
+| skill | preview |
+| --- | --- |
+| dual-edge-borders | <img src="./dual-edge-borders/screenshot.webp" width="320" alt="dual-edge-borders preview"> |
+| markdown-small-caps | <img src="./markdown-small-caps/screenshot.webp" width="320" alt="markdown-small-caps preview"> |
+| compress-web-assets | <img src="./compress-web-assets/screenshot.webp" width="320" alt="compress-web-assets preview"> |
+| unsloppy-prose | <img src="./unsloppy-prose/screenshot.webp" width="320" alt="unsloppy-prose preview"> |
+
 ## contents
 
 - `dual-edge-borders/SKILL.md` - the dual-edge skill
 - `dual-edge-borders/references/tokens.css` - dual-edge css variables and utility classes
+- `dual-edge-borders/screenshot.webp` - dual-edge skill preview
 - `markdown-small-caps/SKILL.md` - the markdown small-caps skill
+- `markdown-small-caps/screenshot.webp` - markdown small-caps skill preview
 - `compress-web-assets/SKILL.md` - the asset compression skill
 - `compress-web-assets/references/formats.md` - format choices, quality starting points, budgets, and responsive ladders
 - `compress-web-assets/references/recipes.md` - audit, conversion, video, audio, svg, font, pdf, wiring, and verification commands
 - `compress-web-assets/scripts/optimize-images.mjs` - batch image encoder using sharp
+- `compress-web-assets/screenshot.webp` - asset compression skill preview
 - `unsloppy-prose/SKILL.md` - the unsloppy prose skill
 - `unsloppy-prose/references/ai-tells.md` - catalog of ai tells, plain replacements, and before/after examples
 - `unsloppy-prose/scripts/check-slop.mjs` - prose scanner for suspicious punctuation, phrases, and patterns
+- `unsloppy-prose/screenshot.webp` - unsloppy prose skill preview
 
 ## install
 

@@ -3,6 +3,8 @@ name: dual-edge-borders
 description: apply the dual-edge border treatment to cards, panels, image frames, search bars, buttons, and tables. use when a ui needs a pair of thin hairline borders with a small gap between them.
 ---
 
+![skill preview](./screenshot.webp)
+
 # dual-edge borders
 
 dual-edge borders are one repeatable edge treatment: a pair of thin hairline borders with a small gap between them. this skill applies only that treatment. preserve the existing colors, typography, icons, surfaces, radii, shadows, and motion unless the request explicitly asks to change them.

@@ -3,6 +3,8 @@ name: compress-web-assets
 description: compress oversized images, video, audio, fonts, documents, and other static assets to speed up site loads. use when a site has huge media files, slow page loads, or needs webp, avif, or responsive image variants.
 ---
 
+![skill preview](./screenshot.webp)
+
 # compress web assets
 
 this skill shrinks site payloads without changing how the site looks. find the largest files first, encode each one in the right format, generate only the sizes the layout actually renders, and update every reference before calling the work done. preserve existing copy, layout, colors, typography, and behavior unless the request asks to change them too.

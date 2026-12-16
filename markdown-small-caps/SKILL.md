@@ -3,6 +3,8 @@ name: markdown-small-caps
 description: write markdown documentation in the lowercase small-capitals prose style used by this repository. use when creating or editing readme files, docs, guides, tables, headings, or any .md file. applies only to markdown prose; never change code, paths, identifiers, or ui copy.
 ---
 
+![skill preview](./screenshot.webp)
+
 # markdown small capitals
 
 markdown docs in this repository read in the lowercase small-capitals voice: calm, plain, and free of decorative casing. the style is the same one used by the root `README.md`.
