@@ -6,24 +6,23 @@ one skill: the silicon signature dual-edge border treatment.
 
 | skill | focus |
 | --- | --- |
-| root `SKILL.md` | dual-edge borders: an outer line and an inner hairline with a small gap |
+| `silicon-signature/` | dual-edge borders: an outer line and an inner hairline with a small gap |
 
 ## contents
 
-- `SKILL.md` - the dual-edge skill
-- `references/tokens.css` - dual-edge css variables and utility classes
+- `silicon-signature/SKILL.md` - the dual-edge skill
+- `silicon-signature/references/tokens.css` - dual-edge css variables and utility classes
 
 ## install
 
-copy the root `SKILL.md` and `references/` into your agent's skills directory as `silicon-signature`.
+copy the `silicon-signature/` folder into your agent's skills directory.
 
 ```sh
 SRC="$(pwd)"                          # run from the repo root
 DEST="$HOME/.config/opencode/skills"  # change per agent, see the table below
 
-mkdir -p "$DEST/silicon-signature"
-cp "$SRC/SKILL.md" "$DEST/silicon-signature/"
-cp -R "$SRC/references" "$DEST/silicon-signature/"
+mkdir -p "$DEST"
+cp -R "$SRC/silicon-signature" "$DEST/"
 
 # verify: should print 1
 find "$DEST/silicon-signature" -maxdepth 1 -name SKILL.md | wc -l
@@ -44,4 +43,4 @@ opencode also auto-discovers `~/.claude/skills`, `~/.agents/skills`, `.claude/sk
 - claude code: mention the skill name in the prompt.
 - codex: run `/skills` to list, or mention `$silicon-signature` to invoke.
 
-point an agent at `SKILL.md` to apply only the dual-edge border treatment.
+point an agent at `silicon-signature/SKILL.md` to apply only the dual-edge border treatment.
