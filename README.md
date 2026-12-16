@@ -20,6 +20,7 @@ a collection of reusable design and ui implementation skills extracted from the 
 | `kenja-chat-widget/` | floating ai chat companion, conversation ui, bilingual controls, and accessibility |
 | `auth-and-conversion-ui/` | login, register, pricing, popups, toasts, install prompts, and conversion surfaces |
 | `public-navbar-design/` | public marketing header, announcement marquee, centered dark nav dock, account dropdown, language toggle, overlay menu, and download behavior |
+| `markdown-small-caps/` | lowercase small-capitals prose for `.md` docs: headings, tables, labels, and body copy, while preserving code, paths, and identifiers |
 
 ## previews
 
@@ -46,6 +47,46 @@ a collection of reusable design and ui implementation skills extracted from the 
 - `references/tokens.css` - starter css tokens and utility classes
 - per-skill folders - each contains a `SKILL.md` with rules, recipes, source file references, and verification checklists
 
-## use
+## install
+
+each folder is a standard agent skill (`<skill-id>/SKILL.md`). copy the skill folders into your agent's skills directory, keeping each folder intact because `references/` and `screenshot.webp` are resolved relative to `SKILL.md`. the root `SKILL.md` is installed as its own folder named `silicon-signature` so its references stay beside it.
+
+```sh
+SRC="$(pwd)"                          # run from the repo root
+DEST="$HOME/.config/opencode/skills"  # change per agent, see the table below
+
+# root silicon signature skill (includes references/ and preview)
+mkdir -p "$DEST/silicon-signature"
+cp "$SRC/SKILL.md" "$SRC/screenshot.webp" "$DEST/silicon-signature/"
+cp -R "$SRC/references" "$DEST/silicon-signature/"
+
+# the feature-area skills
+for d in "$SRC"/*/; do
+  [ -f "$d/SKILL.md" ] || continue
+  name=$(basename "$d")
+  mkdir -p "$DEST/$name"
+  cp -R "${d%/}/." "$DEST/$name/"
+done
+
+# verify: should print 14
+find "$DEST" -maxdepth 2 -name SKILL.md | wc -l
+```
+
+| agent | global (all projects) | project-only |
+| --- | --- | --- |
+| opencode | `~/.config/opencode/skills` | `<project>/.opencode/skills` |
+| claude code | `~/.claude/skills` | `<project>/.claude/skills` |
+| codex | `~/.agents/skills` | `<repo>/.agents/skills` |
+| other agent skills clients | `~/.agents/skills` | `<project>/.agents/skills` |
+
+opencode also auto-discovers `~/.claude/skills`, `~/.agents/skills`, `.claude/skills`, and `.agents/skills`, so installing into `~/.agents/skills` works for opencode, codex, and claude code at once. for a single repository, use the project-only column and commit the copied folders.
+
+### use
+
+- opencode: skills load automatically from their descriptions, or mention an id such as `@silicon-signature` or `@apple-liquid-glass-ui`.
+- claude code: skills load automatically, or mention the skill name in the prompt.
+- codex: run `/skills` to list, or mention `$skill-name` to invoke.
+
+the root `SKILL.md` has id `silicon-signature` (display name `silicon-signature-design-skills`). start there for the core rules, then load the specific feature skill.
 
 point an agent at the relevant `SKILL.md`, or start with the root `SKILL.md` for the core silicon signature rules and then load the specific skill for the feature area being built.
