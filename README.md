@@ -22,10 +22,10 @@ SRC="$(pwd)"                          # run from the repo root
 DEST="$HOME/.config/opencode/skills"  # change per agent, see the table below
 
 mkdir -p "$DEST"
-cp -R "$SRC/silicon-signature" "$DEST/"
+cp -R "$SRC/dual-edge-borders" "$DEST/"
 
 # verify: should print 1
-find "$DEST/silicon-signature" -maxdepth 1 -name SKILL.md | wc -l
+find "$DEST/dual-edge-borders" -maxdepth 1 -name SKILL.md | wc -l
 ```
 
 | agent | global (all projects) | project-only |
