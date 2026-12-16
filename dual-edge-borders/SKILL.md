@@ -1,6 +1,6 @@
 ---
 name: dual-edge-borders
-description: Apply the dual-edge border treatment to cards, panels, image frames, search bars, buttons, and tables. Use when a ui needs a pair of thin hairline borders with a small gap between them.
+description: apply the dual-edge border treatment to cards, panels, image frames, search bars, buttons, and tables. use when a ui needs a pair of thin hairline borders with a small gap between them.
 ---
 
 # dual-edge borders
