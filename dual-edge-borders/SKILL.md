@@ -1,11 +1,11 @@
 ---
-name: silicon-signature
+name: dual-edge-borders
 description: Apply the silicon signature dual-edge border treatment to cards, panels, image frames, search bars, buttons, and tables. Use when a ui needs a pair of thin hairline borders with a small gap between them.
 ---
 
 # dual-edge borders
 
-the silicon signature is one repeatable edge treatment: a pair of thin hairline borders with a small gap between them. this skill applies only that treatment. preserve the existing colors, typography, icons, surfaces, radii, shadows, and motion unless the request explicitly asks to change them.
+dual-edge borders are one repeatable edge treatment: a pair of thin hairline borders with a small gap between them. this skill applies only that treatment. preserve the existing colors, typography, icons, surfaces, radii, shadows, and motion unless the request explicitly asks to change them.
 
 ## the rule
 
